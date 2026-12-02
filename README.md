@@ -96,7 +96,6 @@ h1 {
 
 ## SERVER SIDE PROCESSING:
 <img width="1903" height="970" alt="Screenshot 2026-12-01 164957" src="https://github.com/user-attachments/assets/82a3bd18-8485-4459-a058-313711b2bcbe" />
-![alt text](<Screenshot 2026-12-01 164957.png>)
 
 
 ## HOMEPAGE:
