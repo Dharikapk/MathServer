@@ -1,5 +1,5 @@
 # Ex.05 Design a Website for Server Side Processing
-## Date:
+## Date:01.12.2026
 
 ## AIM:
  To design a website to calculate the power of a lamp filament in an incandescent bulb in the server side. 
@@ -32,12 +32,74 @@ Create a HTML file to implement form based input and output.
 Publish the website in the given URL.
 
 ## PROGRAM :
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<title>Area of Surface</title>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<style type="text/css">
+body {
+    background-color: #00ff11;
+}
+.edge {
+    width: 100%;
+    padding-top: 250px;
+    text-align: center;
+}
+.box {
+    display: inline-block;
+    border: thick dashed #ffffff;
+    width: 500px;
+    min-height: 300px;
+    font-size: 20px;
+    background-color: rgb(23, 53, 222);
+}
+.formelt {
+    color: rgb(9, 10, 11);
+    text-align: center;
+    margin-top: 7px;
+    margin-bottom: 6px;
+}
+h1 {
+    color: rgb(227, 176, 11);
+    padding-top: 20px;
+}
+
+</style>
+</head>
+<body>
+<div class="edge">
+    <div class="box">
+        <h1>Surface area of a Right Cylinder</h1>
+   <form method="POST">
+            {% csrf_token %}
+            <div class="formelt">
+                Radius: <input type="text" name="radius" value="{{r}}">m<br/>
+            </div>
+            <div class="formelt">
+                Height: <input type="text" name="height" value="{{h}}">m<br/>
+            </div>
+            <div class="formelt">
+                <input type="submit" value="Calculate"><br/>
+            </div>
+            <div class="formelt">
+                Area: <input type="text" name="area" value="{{area}}">m<sup>2</sup><br/>
+            </div>
+        </form>
+    </div>
+</div>
+</body>
+</html>
 
 
 ## SERVER SIDE PROCESSING:
+<img width="1903" height="970" alt="Screenshot 2026-12-01 164957" src="https://github.com/user-attachments/assets/82a3bd18-8485-4459-a058-313711b2bcbe" />
 
 
 ## HOMEPAGE:
+<img width="1906" height="965" alt="Screenshot 2026-12-01 163318" src="https://github.com/user-attachments/assets/5a1d8582-4d14-410f-91c1-06adc371a927" />
 
 
 ## RESULT:
